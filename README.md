@@ -39,13 +39,13 @@ const Rushikesh = {
     "backEnd": ["Typescript", "Javascript", "Node", "Express"],
     "frontEnd": ["React", "Storybook"],
     "devOps": ["Git", "Docker🐳", "K8's"],
-    "cloud" : ["Azure", "AWS"],
+    "cloud" : ["AWS"],
     "databases": ["Mongo", "MySql", "PostgreSQL"],
     "uintTesting": ["Jest", "Mocha"],
     "misc": ["GraphQL", "Shell"],
 },
 "architecture": ["Microservices", "Progressive Web App", "Single Page App"],
-"currentlyLearning": []
+"currentlyLearning": ["AI"]
 }
 ```
 ## My Github Stats
