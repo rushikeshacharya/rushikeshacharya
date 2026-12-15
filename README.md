@@ -45,7 +45,7 @@ const Rushikesh = {
     "misc": ["GraphQL", "Shell"],
 },
 "architecture": ["Microservices", "Progressive Web App", "Single Page App"],
-"currentlyLearning": ["AI"]
+"currentlyLearning": ["AWS","AI"]
 }
 ```
 ## My Github Stats
